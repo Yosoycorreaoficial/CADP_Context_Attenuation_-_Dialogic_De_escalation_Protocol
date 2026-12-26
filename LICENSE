@@ -26,3 +26,22 @@ SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
 CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
 OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+ Autoría y Licencia Dual
+
+**Copyright © 2026 Juan Antonio Pulido Correa.** Todos los derechos reservados sobre la autoría original del marco conceptual **Protocolo YositecreoCorrea / CADP (*Context Attenuation & Dialogic De-escalation Protocol*)**.
+
+Este repositorio se distribuye bajo un esquema de **licencia dual** para garantizar tanto la apertura del conocimiento como la protección frente a la apropiación corporativa cerrada:
+
+1. **Código fuente, scripts y configuraciones (`*.py`, `*.js`, `*.json`, `payloads/`):**
+   Se distribuyen bajo la **Licencia Pública General de Affero de GNU, versión 3 (GNU AGPLv3)**.
+   * Cualquier persona u organización puede estudiar, modificar y distribuir el código.
+   * Si el código o las estructuras de datos de este repositorio se integran en un servicio en red, API o plataforma en la nube, es obligatorio liberar el código fuente completo de dicha implementación bajo los mismos términos de la licencia GNU AGPLv3 y mantener el crédito del autor original.
+   * Consulta el texto íntegro en el archivo [`LICENSE`](./LICENSE).
+
+2. **Documentación teórica, protocolos escritos y archivos PDF (`README.md`, `*.pdf`, `docs/`):**
+   Se distribuyen bajo la licencia **Creative Commons Atribución-CompartirIgual 4.0 Internacional (CC BY-SA 4.0)**.
+   * Puedes compartir, citar, traducir y adaptar el material en cualquier medio o formato, siempre que otorgues el **crédito correspondiente** (`Juan Antonio Pulido Correa, 2026`), enlaces a la licencia e indiques si se realizaron cambios.
+   * Si remezclas, transformas o creas a partir de esta documentación, debes distribuir tus contribuciones bajo la **misma licencia CC BY-SA 4.0**.
+   * Consulta los términos completos en [creativecommons.org/licenses/by-sa/4.0/deed.es](https://creativecommons.org/licenses/by-sa/4.0/deed.es).
+
